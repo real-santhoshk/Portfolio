@@ -172,9 +172,9 @@ button:focus-visible {
 }
 
 .menu-toggle {
+    display: none;
     position: relative;
     z-index: 20;
-    display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 5px;
@@ -383,6 +383,7 @@ footer {
     }
 
     .menu-toggle {
+        display: flex;
         margin: 12px;
     }
 
