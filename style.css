@@ -130,8 +130,8 @@ button:focus-visible {
 }
 
 .sidebar-logo img {
-    width: 35px;
-    height: 35px;
+    width: 45px;
+    height: 45px;
     object-fit: contain;
     transition: transform 160ms ease;
 }
