@@ -120,23 +120,26 @@ button:focus-visible {
 }
 .sidebar-logo {
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
-    width: 55px;
-    height: 55px;
-    margin: 20px auto 35px;
+    width: 45px;
+    height: 45px;
+    margin: 0 0 25px 8px;
     text-decoration: none;
+    flex-shrink: 0;
 }
 
 .sidebar-logo img {
     width: 35px;
     height: 35px;
     object-fit: contain;
+    transition: transform 160ms ease;
 }
 
 .sidebar-logo:hover img {
     transform: scale(1.1);
 }
+
 .sidebar {
     position: fixed;
     inset: 0 auto 0 0;
