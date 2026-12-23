@@ -362,11 +362,22 @@ footer {
 
     .sidebar {
         position: relative;
-        inset: auto;
-        width: auto;
-        height: auto;
-        padding: 0;
-        overflow: visible;
+    }
+
+    .sidebar-logo {
+        position: absolute;
+        left: 50%;
+        top: 12px;
+        transform: translateX(-50%);
+        margin: 0;
+        width: 54px;
+        height: 54px;
+        justify-content: center;
+    }
+
+    .sidebar-logo img {
+        width: 44px;
+        height: 44px;
     }
 
     .image {
