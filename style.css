@@ -31,8 +31,11 @@ html.custom-cursor-enabled * {
     position: fixed;
     top: 0;
     left: 0;
-    width: 24px;
-    height: 24px;
+    width: 28px;          
+    height: 28px;
+    max-width: 28px;
+    max-height: 28px;
+    object-fit: contain;
     pointer-events: none;
     z-index: 9999;
     opacity: 0;
@@ -43,6 +46,7 @@ html.custom-cursor-enabled * {
 .custom-cursor.is-visible {
     opacity: 1;
 }
+
 
 ::-webkit-scrollbar {
     width: 14px;
