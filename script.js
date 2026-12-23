@@ -1,8 +1,14 @@
-
 const customCursor = document.querySelector(".custom-cursor");
 
 if (customCursor && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    let cursorInitialized = false;
+
     const showCustomCursor = () => {
+        if (cursorInitialized) {
+            return;
+        }
+        cursorInitialized = true;
+
         document.documentElement.classList.add("custom-cursor-enabled");
         document.addEventListener("pointermove", (event) => {
             if (event.pointerType === "touch") {
@@ -70,18 +76,17 @@ if (sidebar && menuToggle && navigation) {
             activeSection = sections[sections.length - 1];
         }
 
-        if (activeSection) {
-            sectionLinks.forEach((link) => {
-                const isActive = link.dataset.section === activeSection.id;
-                link.classList.toggle("is-active", isActive);
-                if (isActive) {
-                    link.setAttribute("aria-current", "location");
-                } else {
-                    link.removeAttribute("aria-current");
-                }
-            });
-        }
+        sectionLinks.forEach((link) => {
+            const isActive = Boolean(activeSection && link.dataset.section === activeSection.id);
+            link.classList.toggle("is-active", isActive);
+            if (isActive) {
+                link.setAttribute("aria-current", "location");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
     };
+
     let scrollFrame = null;
     window.addEventListener(
         "scroll",

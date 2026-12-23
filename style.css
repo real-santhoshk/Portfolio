@@ -7,6 +7,7 @@ html {
 *,
 *::before,
 *::after {
+    box-sizing: border-box;
     -webkit-user-select: none;
     user-select: none;
 }
@@ -19,6 +20,28 @@ html {
     --gray-300: #d9d9d9;
     --gray-600: #595959;
     --sidebar-width: 250px;
+}
+
+html.custom-cursor-enabled,
+html.custom-cursor-enabled * {
+    cursor: none;
+}
+
+.custom-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    transform: translate3d(-100px, -100px, 0);
+    transition: opacity 140ms ease;
+}
+
+.custom-cursor.is-visible {
+    opacity: 1;
 }
 
 ::-webkit-scrollbar {
@@ -69,6 +92,7 @@ button:focus-visible {
 }
 
 .me {
+    position: relative;
     display: flex;
     place-content: center;
 }
@@ -88,6 +112,7 @@ button:focus-visible {
     position: absolute;
     z-index: 2;
     filter: blur(0.3px);
+    pointer-events: none;
 }
 
 .sidebar-logo {
@@ -120,7 +145,6 @@ button:focus-visible {
     align-items: stretch;
     width: var(--sidebar-width);
     height: 100vh;
-    box-sizing: border-box;
     gap: 0;
     padding: 20px 12px;
     overflow-y: auto;
@@ -335,9 +359,9 @@ footer {
     .sidebar {
         position: relative;
         inset: auto;
-        width: auto;
+        width: 100%;
         height: auto;
-        padding: 0;
+        padding: 12px;
         overflow: visible;
     }
 
@@ -355,12 +379,12 @@ footer {
     }
 
     .menu-toggle {
-        margin: 12px;
+        margin: 0 0 8px;
     }
 
     .navbar {
         flex: none;
-        padding: 0 12px;
+        padding: 0;
         transition: max-height 280ms ease, opacity 180ms ease, transform 280ms ease,
             flex-basis 280ms ease, padding 280ms ease, visibility 0s;
     }
