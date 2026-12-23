@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Santhosh Kumar | Web Developer</title>
+</head>
+
+<body>
+    <img class="custom-cursor" src="cursor.svg" alt="" aria-hidden="true">
+    <aside class="sidebar">
+        <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"
+            aria-label="Open navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="navbar" id="primary-navigation" aria-label="Main navigation">
+            <ul class="nav">
+                <li><button data-section="home" onclick="location.href='#home'">
+                        <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="vertical-align: -0.15em;">
+                            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                            <path
+                                d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                        </svg>
+                        Home</button></li>
+                <li><button data-section="about" onclick="location.href='#about'">
+                        <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="vertical-align: -0.15em;">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 16v-4" />
+                            <path d="M12 8h.01" />
+                        </svg>
+                        About</button></li>
+                <li><button data-section="services" onclick="location.href='#services'">
+                        <svg width="1.15em" height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="vertical-align: -0.15em;">
+                            <path
+                                d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                            <circle cx="12" cy="12" r="3" />
+                        </svg>
+                        Services</button></li>
+                <li><button data-section="portfolio" onclick="location.href='#portfolio'"><svg width="1.15em"
+                            height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -0.15em;">
+                            <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                            <rect width="20" height="14" x="2" y="6" rx="2" />
+                        </svg>
+                        Portfolio</button></li>
+                <li><button data-section="reviews" onclick="location.href='#reviews'"><svg width="1.15em"
+                            height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -0.15em;">
+                            <path
+                                d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+                        </svg>
+                        Reviews</button></li>
+                <li><button data-section="contact" onclick="location.href='#contact'"><svg width="1.15em"
+                            height="1.15em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -0.15em;">
+                            <rect width="20" height="16" x="2" y="4" rx="2" />
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                        Contact</button></li>
+            </ul>
+        </nav>
+    </aside>
+    <section id="home">
+        <div class="home">
+            <h1>Hi, I'm Santhosh Kumar</h1>
+            <h2>Creative Web Developer & Tech Enthusiast</h2>
+            <p>
+                I design and develop modern, responsive, and user-friendly
+                websites that combine creativity with functionality.
+                I enjoy transforming ideas into meaningful digital
+                experiences through innovative design and technology.
+            </p>
+            <button onclick="location.href='#contact'">Let's Talk</button>
+        </div>
+
+        <div class="me">
+            <img src="Scribble.gif" class="scribble" alt="Decorative scribble">
+            <img src="image.png" class="image" alt="Santhosh Kumar">
+        </div>
+    </section>
+    <section id="about">
+        <h1>About Me</h1>
+        <h2>Turning Ideas Into Digital Experiences</h2>
+        <p>
+            I'm Santhosh Kumar, a BCA graduate passionate about
+            web development, technology, and digital innovation.
+            I enjoy building visually appealing websites and
+            exploring new technologies to enhance my skills.
+            My goal is to transform creative ideas into practical
+            digital solutions while continuously learning and growing.
+        </p>
+        <button onclick="location.href='#portfolio'">Explore My Work</button>
+    </section>
+    <section id="services">
+        <h1>What I Do</h1>
+        <p>Creative solutions designed to bring your ideas to life.</p>
+
+        <div class="service-container">
+            <div class="service">
+                <h2>Web Development</h2>
+                <p>Building responsive, functional, and modern websites.</p>
+            </div>
+
+            <div class="service">
+                <h2>UI/UX Design</h2>
+                <p>Creating clean, intuitive, and engaging user interfaces.</p>
+            </div>
+
+            <div class="service">
+                <h2>Website Design</h2>
+                <p>Designing visually appealing websites that reflect your brand.</p>
+            </div>
+
+            <div class="service">
+                <h2>Frontend Development</h2>
+                <p>Bringing creative designs to life using HTML, CSS, and JavaScript.</p>
+            </div>
+        </div>
+    </section>
+    <section id="portfolio">
+        <h1>My Creative Space</h1>
+        <h2>Projects & Experiments</h2>
+        <p>
+            A collection of my projects, creative experiments,
+            and development work. Every project represents
+            an opportunity to learn, innovate, and create
+            something meaningful.
+        </p>
+    </section>
+    <section id="reviews">
+        <h1>Client Reviews</h1>
+        <h2>Words That Motivate Me</h2>
+        <p>
+            Every collaboration is an opportunity to create
+            something valuable. Your trust and feedback inspire
+            me to keep learning, improving, and delivering quality work.
+        </p>
+    </section>
+    <section id="contact">
+        <h1>Have a Project in Mind?</h1>
+        <h2>Let's Create Something Amazing Together.</h2>
+        <p>
+            Whether you have an idea, a project, or simply want
+            to connect, I'd love to hear from you.
+            Let's turn your vision into reality.
+        </p>
+
+        <button onclick="location.href='mailto:real.santhoshk@gmail.com'">
+            Get In Touch
+        </button>
+    </section>
+    <footer>
+        <p>&copy; 2026 Santhosh Kumar. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
