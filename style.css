@@ -190,6 +190,13 @@ button:focus-visible {
     background: currentColor;
     transition: transform 220ms ease, opacity 160ms ease;
 }
+.menu-toggle:hover,
+.menu-toggle:focus,
+.menu-toggle:active {
+    background: transparent;
+    color: var(--white);
+    border-color: transparent;
+}
 
 .sidebar.is-open .menu-toggle span:first-child {
     transform: translateY(7px) rotate(45deg);
