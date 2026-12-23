@@ -7,7 +7,6 @@ html {
 *,
 *::before,
 *::after {
-    box-sizing: border-box;
     -webkit-user-select: none;
     user-select: none;
 }
@@ -24,17 +23,17 @@ html {
 
 html.custom-cursor-enabled,
 html.custom-cursor-enabled * {
-    cursor: none;
+    cursor: none !important;
 }
 
 .custom-cursor {
     position: fixed;
     top: 0;
     left: 0;
-    width: 28px;          
-    height: 28px;
-    max-width: 28px;
-    max-height: 28px;
+    width: 24px !important;
+    height: 24px !important;
+    max-width: 24px !important;
+    max-height: 24px !important;
     object-fit: contain;
     pointer-events: none;
     z-index: 9999;
@@ -46,7 +45,6 @@ html.custom-cursor-enabled * {
 .custom-cursor.is-visible {
     opacity: 1;
 }
-
 
 ::-webkit-scrollbar {
     width: 14px;
@@ -96,7 +94,6 @@ button:focus-visible {
 }
 
 .me {
-    position: relative;
     display: flex;
     place-content: center;
 }
@@ -116,7 +113,6 @@ button:focus-visible {
     position: absolute;
     z-index: 2;
     filter: blur(0.3px);
-    pointer-events: none;
 }
 
 .sidebar-logo {
@@ -149,6 +145,7 @@ button:focus-visible {
     align-items: stretch;
     width: var(--sidebar-width);
     height: 100vh;
+    box-sizing: border-box;
     gap: 0;
     padding: 20px 12px;
     overflow-y: auto;
@@ -363,9 +360,9 @@ footer {
     .sidebar {
         position: relative;
         inset: auto;
-        width: 100%;
+        width: auto;
         height: auto;
-        padding: 12px;
+        padding: 0;
         overflow: visible;
     }
 
@@ -383,12 +380,12 @@ footer {
     }
 
     .menu-toggle {
-        margin: 0 0 8px;
+        margin: 12px;
     }
 
     .navbar {
         flex: none;
-        padding: 0;
+        padding: 0 12px;
         transition: max-height 280ms ease, opacity 180ms ease, transform 280ms ease,
             flex-basis 280ms ease, padding 280ms ease, visibility 0s;
     }
