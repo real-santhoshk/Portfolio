@@ -1,5 +1,7 @@
 html {
     scroll-behavior: smooth;
+    scrollbar-color: var(--black) var(--gray-100);
+    scrollbar-width: auto;
 }
 
 *,
@@ -7,32 +9,6 @@ html {
 *::after {
     -webkit-user-select: none;
     user-select: none;
-}
-
-html.custom-cursor-enabled,
-html.custom-cursor-enabled *,
-html.custom-cursor-enabled *::before,
-html.custom-cursor-enabled *::after {
-    cursor: none !important;
-}
-
-.custom-cursor {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 100;
-    width: 32px;
-    height: 32px;
-    opacity: 0;
-    pointer-events: none;
-    transform: translate3d(-100px, -100px, 0);
-    filter: brightness(0) invert(1);
-    mix-blend-mode: difference;
-    transition: opacity 80ms ease;
-}
-
-.custom-cursor.is-visible {
-    opacity: 1;
 }
 
 :root {
@@ -43,11 +19,6 @@ html.custom-cursor-enabled *::after {
     --gray-300: #d9d9d9;
     --gray-600: #595959;
     --sidebar-width: 250px;
-}
-
-html {
-    scrollbar-color: var(--black) var(--gray-100);
-    scrollbar-width: auto;
 }
 
 ::-webkit-scrollbar {
@@ -83,6 +54,7 @@ button {
     color: var(--white);
     font: inherit;
     font-weight: 600;
+    cursor: pointer;
     transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
 }
 
@@ -105,7 +77,6 @@ button:focus-visible {
     width: 280px;
     height: 290.5px;
     padding-top: 100px;
-    padding-left: -75px;
     filter: blur(0.3px);
 }
 
@@ -118,6 +89,7 @@ button:focus-visible {
     z-index: 2;
     filter: blur(0.3px);
 }
+
 .sidebar-logo {
     display: flex;
     justify-content: flex-start;
@@ -172,6 +144,8 @@ button:focus-visible {
 }
 
 .menu-toggle {
+    position: relative;
+    z-index: 20;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -180,6 +154,10 @@ button:focus-visible {
     height: 44px;
     margin: 0 0 16px;
     padding: 10px;
+    flex-shrink: 0;
+    background: transparent;
+    color: var(--white);
+    border-color: transparent;
 }
 
 .menu-toggle span {
@@ -190,6 +168,7 @@ button:focus-visible {
     background: currentColor;
     transition: transform 220ms ease, opacity 160ms ease;
 }
+
 .menu-toggle:hover,
 .menu-toggle:focus,
 .menu-toggle:active {
@@ -366,7 +345,6 @@ footer {
         width: 150px;
         height: 160.5px;
         padding-top: 80px;
-        padding-left: -60px;
     }
 
     .scribble {
